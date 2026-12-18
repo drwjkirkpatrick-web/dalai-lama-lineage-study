@@ -24,10 +24,10 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
   - [x] Wave 2 (ch 11–20) drafted + mechanically verified: 20/20 all PASS (zero warnings)
   - [x] Wave 3 (ch 21–30) drafted + mechanically verified: 30/30 all PASS (zero warnings)
   - [x] Wave 4 (ch 31–40) drafted + mechanically verified: 40/40 all PASS (zero warnings)
-  - [ ] Wave 5 (ch 41–50) pending
+  - [x] Wave 5 (ch 41–50) drafted + mechanically verified: 50/50 all PASS (zero warnings)
 
 ### Not Started
-- [ ] Parent mechanical verification per wave (structure, footnote pairing, quote substrings, blocked domains)
+- [x] Parent mechanical verification per wave (structure, footnote pairing, quote substrings, blocked domains)
 - [ ] sources.md (ledger-rendered Sources for repo)
 - [ ] README.md final (Phosphorus voice), LICENSE-note file
 - [ ] gh repo create dalai-lama-lineage-study (public), push main
