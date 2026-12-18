@@ -23,7 +23,7 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
   - [x] Wave 1 (ch 01–10) drafted + mechanically verified: 10/10 quotes substring-verified, footnotes paired, all PASS
   - [x] Wave 2 (ch 11–20) drafted + mechanically verified: 20/20 all PASS (zero warnings)
   - [x] Wave 3 (ch 21–30) drafted + mechanically verified: 30/30 all PASS (zero warnings)
-  - [ ] Wave 4 (ch 31–40) pending
+  - [x] Wave 4 (ch 31–40) drafted + mechanically verified: 40/40 all PASS (zero warnings)
   - [ ] Wave 5 (ch 41–50) pending
 
 ### Not Started
