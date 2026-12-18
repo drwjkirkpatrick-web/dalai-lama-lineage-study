@@ -538,9 +538,26 @@ Copy
     - [October](https://www.dalailama.com/news/archive/2016/10)
     - [September](https://www.dalailama.com/news/archive/2016/9)
     - [August](https://www.dalailama.com/news/archive/2016/8)
-
-[... middle omitted — see footer ...]
-
+    - [July](https://www.dalailama.com/news/archive/2016/7)
+    - [June](https://www.dalailama.com/news/archive/2016/6)
+    - [May](https://www.dalailama.com/news/archive/2016/5)
+    - [April](https://www.dalailama.com/news/archive/2016/4)
+    - [March](https://www.dalailama.com/news/archive/2016/3)
+    - [February](https://www.dalailama.com/news/archive/2016/2)
+    - [January](https://www.dalailama.com/news/archive/2016/1)
+  - [2015 Archive](https://www.dalailama.com/books#)    - [December](https://www.dalailama.com/news/archive/2015/12)
+    - [November](https://www.dalailama.com/news/archive/2015/11)
+    - [October](https://www.dalailama.com/news/archive/2015/10)
+    - [September](https://www.dalailama.com/news/archive/2015/9)
+    - [August](https://www.dalailama.com/news/archive/2015/8)
+    - [July](https://www.dalailama.com/news/archive/2015/7)
+    - [June](https://www.dalailama.com/news/archive/2015/6)
+    - [May](https://www.dalailama.com/news/archive/2015/5)
+    - [April](https://www.dalailama.com/news/archive/2015/4)
+    - [March](https://www.dalailama.com/news/archive/2015/3)
+    - [February](https://www.dalailama.com/news/archive/2015/2)
+    - [January](https://www.dalailama.com/news/archive/2015/1)
+  - [2014 Archive](https://www.dalailama.com/books#)    - [December](https://www.dalailama.com/news/archive/2014/12)
     - [November](https://www.dalailama.com/news/archive/2014/11)
     - [October](https://www.dalailama.com/news/archive/2014/10)
     - [September](https://www.dalailama.com/news/archive/2014/9)
@@ -681,9 +698,3 @@ Copy
   - [Contact](https://www.dalailama.com/office/contact)
 - [Books](https://www.dalailama.com/books)
 - [LIVE Webcasts](https://www.dalailama.com/live)
-
-──────── [TRUNCATED] ────────
-Showing 29,999 chars (head) + 9,895 chars (tail) of 41,241 total clean characters.
-Full text saved to: /home/walker/.hermes/cache/web/www.dalailama.com-b7a5dbc087.md
-To read the omitted middle: read_file path="/home/walker/.hermes/cache/web/www.dalailama.com-b7a5dbc087.md" offset=539 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────

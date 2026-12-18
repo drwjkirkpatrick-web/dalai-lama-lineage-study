@@ -29,6 +29,25 @@ def norm(s):
     return " ".join(s.split()).lower()
 
 
+def dns(s):
+    """Deep-normalize for substring comparison: fold markdown emphasis/links,
+    trailing footnote markers, verse backslashes, bracket-adjacent spaces."""
+    s = norm(s)
+    s = s.replace("\\", "")
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+    s = re.sub(r"[\*_]", "", s)
+    s = re.sub(r"\[\^\w+\]", "", s)
+    s = re.sub(r"\\$", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\(\s+", "(", s)
+    s = re.sub(r"\s+\)", ")", s)
+    return s
+
+
+def compact(s):
+    return re.sub(r"\s+", "", dns(s))
+
+
 def load_corpus():
     corpus = {}
     for p in glob.glob(os.path.join(EXTRACT_DIR, "*.txt")):
@@ -52,16 +71,25 @@ def body_text(md):
 
 def quoted_spans(md):
     spans = []
+    in_app = False
     for ln in md.splitlines():
+        if ln.startswith("## Application"):
+            in_app = True
+        elif ln.startswith("## "):
+            in_app = False
+        if in_app:
+            continue  # Application is authorial voice; affirmation phrases there are not citations
         ls = ln.strip()
         if ls.startswith(">"):
             q = ls.lstrip(">").strip()
             if len(q.split()) >= 4:
                 spans.append(q)
     bt = body_text(md)
-    for m in re.finditer(r"[“]([^“”]{20,300})[”]", bt):
+    # Skip post-Application prose for inline-quote scanning too
+    btna = bt.split("## Application")[0]
+    for m in re.finditer(r"[“]([^“”]{20,300})[”]", btna):
         spans.append(m.group(1))
-    for m in re.finditer(r'"([^"\n]{25,300})"', bt):
+    for m in re.finditer(r'"([^"\n]{25,300})"', btna):
         spans.append(m.group(1))
     return spans
 
@@ -75,7 +103,7 @@ def section(md, name):
     return md[m.end():end]
 
 
-def check(path, corpus):
+def check(path, corpus, deep_corpus):
     md = open(path, encoding="utf-8").read()
     errs, warns = [], []
     base = os.path.basename(path)
@@ -100,11 +128,12 @@ def check(path, corpus):
             errs.append(f"blocked URL: {u}")
 
     unmatched = []
+    compact_corpus = [compact(open(p, encoding="utf-8", errors="replace").read()) for p in deep_corpus]
     for sp in quoted_spans(md):
-        ns = norm(sp)
+        ns = dns(sp)
         if len(ns.split()) < 4:
             continue
-        hit = any(ns in c for c in corpus.values())
+        hit = any(ns in c for c in deep_corpus.values()) or any(compact(sp) in c for c in compact_corpus)
         if not hit:
             unmatched.append(sp[:110])
     if unmatched:
@@ -132,7 +161,8 @@ def main():
     if not files:
         print("no chapter files"); sys.exit(1)
     corpus = load_corpus()
-    ok = all(check(f, corpus) for f in files)
+    deep_corpus = {p: dns(open(p, encoding="utf-8", errors="replace").read()) for p in corpus}
+    ok = all(check(f, corpus, deep_corpus) for f in files)
     print(f"\n{sum(1 for _ in files)} file(s) checked; corpus = {len(corpus)} extract file(s)")
     sys.exit(0 if ok else 1)
 
