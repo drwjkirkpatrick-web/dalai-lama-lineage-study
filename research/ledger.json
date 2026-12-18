@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.lotsawahouse.org/tibetan-masters/geshe-langri-thangpa/eight-verses-training-mind",
+      "title": "Eight Verses of Training the Mind — Lotsawa House (CC BY-NC 4.0)",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 2,
+      "url": "https://www.lotsawahouse.org/topics/lojong",
+      "title": "Lotsawa House Mind Training (Lojong) topic index",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 3,
+      "url": "https://studybuddhism.com/en/tibetan-buddhism/original-texts/sutra-texts/eight-verses-of-mind-training",
+      "title": "Eight Verses of Mind Training — Study Buddhism (Berzin)",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 4,
+      "url": "https://studybuddhism.com/en/advanced-studies/lam-rim/bodhichitta/the-dalai-lama-on-the-six-perfections-six-paramitas",
+      "title": "The Dalai Lama on the Six Perfections — Study Buddhism",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 5,
+      "url": "https://en.wikipedia.org/wiki/List_of_Dalai_Lamas",
+      "title": "List of Dalai Lamas — Wikipedia",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 6,
+      "url": "https://encyclopediaofbuddhism.org/wiki/Dalai_Lama_(incarnation_lineage)",
+      "title": "Dalai Lama incarnation lineage — Encyclopedia of Buddhism",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 7,
+      "url": "https://www.dalailama.com/videos/18-great-stages-of-the-path-lam-rim-commentaries",
+      "title": "18 Great Stages of the Path commentaries — dalailama.com",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 8,
+      "url": "https://en.wikipedia.org/wiki/Gelug",
+      "title": "Gelug — Wikipedia",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 9,
+      "url": "https://www.dalailama.com/news/2023/teachings-for-taiwanese-2023-second-day",
+      "title": "Teachings for Taiwanese 2023 Second Day — dalailama.com",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 10,
+      "url": "https://www.dalailama.com/news/2018/teachings-at-shewatsel",
+      "title": "Teachings at Shewatsel 2018 — dalailama.com",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 11,
+      "url": "https://www.lotsawahouse.org/tibetan-masters/tsongkhapa/three-principal-aspects",
+      "title": "Three Principal Aspects of the Path — Lotsawa House",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 12,
+      "url": "https://www.lotsawahouse.org/tibetan-masters/tsongkhapa",
+      "title": "Tsongkhapa Lobzang Drakpa series — Lotsawa House",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 13,
+      "url": "https://www.lotsawahouse.org/topics/lamrim",
+      "title": "Lamrim series — Lotsawa House",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 14,
+      "url": "https://www.84000.co/documents/terms-of-use",
+      "title": "84000 Terms of Use — CC BY-NC-ND 4.0 translations",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 15,
+      "url": "https://84000.co/translation/toh21",
+      "title": "The Heart of the Perfection of Wisdom (Heart Sutra) Toh 21 — 84000",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 16,
+      "url": "https://www.nobelprize.org/prizes/peace/1989/summary",
+      "title": "The Nobel Peace Prize 1989 — NobelPrize.org",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 17,
+      "url": "https://www.nobelprize.org/prizes/peace/1989/lama/facts",
+      "title": "The 14th Dalai Lama Facts — NobelPrize.org",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 18,
+      "url": "https://www.nobelprize.org/prizes/peace/1989/ceremony-speech",
+      "title": "Nobel 1989 Presentation Speech — NobelPrize.org",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 19,
+      "url": "https://en.wikipedia.org/wiki/Mind_%26_Life_Institute",
+      "title": "Mind and Life Institute — Wikipedia",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 20,
+      "url": "https://dalailama.ca/buddhism-and-science",
+      "title": "Buddhism and Science: Mind and Life dialogues — dalailama.ca",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 21,
+      "url": "https://www.lotsawahouse.org/tibetan-masters/gyalse-thogme-zangpo/37-practices-all-bodhisattvas",
+      "title": "37 Practices of All the Bodhisattvas — Lotsawa House",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 22,
+      "url": "https://www.lotsawahouse.org/tibetan-masters/patrul-rinpoche/bodhicharyavatara-brightly-shining-sun",
+      "title": "The Brightly Shining Sun (Patrul Rinpoche on Bodhicharyavatara) — Lotsawa House",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 23,
+      "url": "https://www.lotsawahouse.org/tibetan-masters/alak-zenkar/bodhicharyavatara-teaching-methods-overview",
+      "title": "Bodhicharyavatara Teaching Methods and Overview — Lotsawa House",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 24,
+      "url": "https://treasuryoflives.org/incarnation/Dalai-Lama",
+      "title": "Dalai Lama incarnation line — Treasury of Lives",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 25,
+      "url": "https://treasuryoflives.org/biographies/view/biography/6065",
+      "title": "The Fifth Dalai Lama biography — Treasury of Lives",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 26,
+      "url": "https://treasuryoflives.org/en/biographies/view/biography/10687",
+      "title": "The First Dalai Lama biography — Treasury of Lives",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 27,
+      "url": "https://www.lotsawahouse.org/tibetan-masters/tsongkhapa/foundation-of-all-qualities",
+      "title": "Foundation of All Qualities — Lotsawa House",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 28,
+      "url": "https://seelearning.emory.edu/en/about",
+      "title": "About SEE Learning — Emory University",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 29,
+      "url": "https://compassion.emory.edu/see-learning",
+      "title": "SEE Learning overview — Emory Compassion Center",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 30,
+      "url": "https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/brief-biography",
+      "title": "Brief Biography of the 14th Dalai Lama — dalailama.com",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 31,
+      "url": "https://www.dalailama.com/teachings/training-the-mind",
+      "title": "Training the Mind teachings hub — dalailama.com",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": 32,
+      "url": "https://treasuryoflives.org/biographies/view/Tsongkhapa/TBRC_P64",
+      "title": "Tsongkhapa biography — Treasury of Lives",
+      "accessed": "2026-12-17"
+    }
+  ]
+}
