@@ -19,7 +19,7 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
 - [x] TEMPLATE.md — fixed chapter structure and citation rules
 
 ### In Progress
-- [ ] Drafting waves: chapters 1–50 (10 waves × 5 chapters, one subagent per wave, exclusive file ownership)
+- [x] Drafting waves: chapters 1–50 (10 waves × 5 chapters, one subagent per wave, exclusive file ownership)
   - [x] Wave 1 (ch 01–10) drafted + mechanically verified: 10/10 quotes substring-verified, footnotes paired, all PASS
   - [x] Wave 2 (ch 11–20) drafted + mechanically verified: 20/20 all PASS (zero warnings)
   - [x] Wave 3 (ch 21–30) drafted + mechanically verified: 30/30 all PASS (zero warnings)
@@ -28,9 +28,9 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
 
 ### Not Started
 - [x] Parent mechanical verification per wave (structure, footnote pairing, quote substrings, blocked domains)
-- [ ] sources.md (ledger-rendered Sources for repo)
-- [ ] README.md final (Phosphorus voice), LICENSE-note file
-- [ ] gh repo create dalai-lama-lineage-study (public), push main
+- [x] sources.md (ledger-rendered Sources for repo)
+- [x] README.md final (Phosphorus voice), LICENSE-note file
+- [x] gh repo create dalai-lama-lineage-study (public), push main
 
 ## 3. Architecture & Key Decisions
 | Decision | Rationale | Date |
