@@ -34,10 +34,17 @@ def dns(s):
     trailing footnote markers, verse backslashes, bracket-adjacent spaces."""
     s = norm(s)
     s = s.replace("\\", "")
-    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+    s = re.sub(r"\[\d+\]\([^)]*\)", "", s)       # Wikipedia [73](url) cite markers
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)   # fold remaining md links to anchor text
+    s = re.sub(r"\[?\d+\]?", "", s)            # leftover [73] / bare-number refs
+    s = s.replace("№", "")
+    s = s.replace("″", '"')
     s = re.sub(r"[\*_]", "", s)
-    s = re.sub(r"\[\^\w+\]", "", s)
-    s = re.sub(r"\\$", "", s)
+    s = re.sub(r"[\[\]]", "", s)
+    s = re.sub(r"[\^]", "", s)
+    s = re.sub(r'[“”‘’«»"\']', "", s)
+    s = re.sub(r":\s+", ": ", s)
+    s = re.sub(r"[\s,;:.\-–—]+$", "", s)
     s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"\(\s+", "(", s)
     s = re.sub(r"\s+\)", ")", s)

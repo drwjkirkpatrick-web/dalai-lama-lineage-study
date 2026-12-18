@@ -20,6 +20,7 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
 
 ### In Progress
 - [ ] Drafting waves: chapters 1–50 (10 waves × 5 chapters, one subagent per wave, exclusive file ownership)
+  - [x] Wave 1 (ch 01–10) drafted + mechanically verified: 10/10 quotes substring-verified, footnotes paired, all PASS
 
 ### Not Started
 - [ ] Parent mechanical verification per wave (structure, footnote pairing, quote substrings, blocked domains)
