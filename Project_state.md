@@ -21,6 +21,8 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
 ### In Progress
 - [ ] Drafting waves: chapters 1–50 (10 waves × 5 chapters, one subagent per wave, exclusive file ownership)
   - [x] Wave 1 (ch 01–10) drafted + mechanically verified: 10/10 quotes substring-verified, footnotes paired, all PASS
+  - [x] Wave 2 (ch 11–20) drafted + mechanically verified: 20/20 all PASS (zero warnings)
+  - [ ] **PAUSED at user request 2026-12-17 — resume at wave 3 per docs/NEXT-STEPS.md**
 
 ### Not Started
 - [ ] Parent mechanical verification per wave (structure, footnote pairing, quote substrings, blocked domains)
@@ -42,7 +44,7 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
 - Risk: kr.dalailama.com mirror pages die → chapters may cite canonical dalailama.com news pages instead; verify per fetch.
 
 ## 5. Next Step (only ONE)
-> **Next:** Dispatch wave 1 (chapters 1–5) via delegate_task.
+> **Next:** Resume: dispatch wave 3 (children 21–25 and 26–30) per docs/NEXT-STEPS.md §2.
 
 ## 6. Environment & Tooling Notes
 - Ledger: research/ledger.json via HERMES_CITATION_LEDGER (skill: grounded-citations, scripts/sources.py).
@@ -51,8 +53,10 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
 
 ## 7. Recent Session Log
 - 2026-12-17: Scaffolded project; parent sweep (34 sources); wrote source-bank, curriculum, template, state.
+- 2026-12-17: Waves 1–2 drafted by 4 children (ch 01–20); both waves mechanically verified (all PASS); paused at user request — handoff in docs/NEXT-STEPS.md.
 
 ## 8. References
 - Curriculum: curriculum.md
 - Template: TEMPLATE.md
 - Bank: research/source-bank.md
+- Resume handoff: docs/NEXT-STEPS.md
