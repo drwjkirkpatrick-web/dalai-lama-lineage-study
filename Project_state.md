@@ -22,7 +22,9 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
 - [ ] Drafting waves: chapters 1–50 (10 waves × 5 chapters, one subagent per wave, exclusive file ownership)
   - [x] Wave 1 (ch 01–10) drafted + mechanically verified: 10/10 quotes substring-verified, footnotes paired, all PASS
   - [x] Wave 2 (ch 11–20) drafted + mechanically verified: 20/20 all PASS (zero warnings)
-  - [ ] **PAUSED at user request 2026-12-17 — resume at wave 3 per docs/NEXT-STEPS.md**
+  - [x] Wave 3 (ch 21–30) drafted + mechanically verified: 30/30 all PASS (zero warnings)
+  - [ ] Wave 4 (ch 31–40) pending
+  - [ ] Wave 5 (ch 41–50) pending
 
 ### Not Started
 - [ ] Parent mechanical verification per wave (structure, footnote pairing, quote substrings, blocked domains)
@@ -54,6 +56,7 @@ A 50-chapter daily study on Tibetan Buddhism through the Dalai Lama (Gelug) line
 ## 7. Recent Session Log
 - 2026-12-17: Scaffolded project; parent sweep (34 sources); wrote source-bank, curriculum, template, state.
 - 2026-12-17: Waves 1–2 drafted by 4 children (ch 01–20); both waves mechanically verified (all PASS); paused at user request — handoff in docs/NEXT-STEPS.md.
+- 2026-12-18: Wave 3 resumed: dispatched two subagents for ch 21–30. Parent fixed formatting drift (`/` → `\` in blockquotes, removed unused footnotes, corrected paraphrased quotes). All 10 chapters PASS verifier. Committed.
 
 ## 8. References
 - Curriculum: curriculum.md
